@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "D:/javafx-sdk-24.0.1/lib/*.jar",
+        "../mysql-connector-j-9.7.0/mysql-connector-j-9.7.0.jar",
+        "lib/*.jar"
+    ],
+    "css.validate": false
+}
